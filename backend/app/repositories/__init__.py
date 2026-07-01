@@ -1,0 +1,3 @@
+from .study_group_repository import StudyGroupRepository
+from .student_repository import StudentRepository
+from .activity_repository import ActivityRepository
